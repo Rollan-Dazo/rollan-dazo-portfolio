@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Rollan D. Dazo – Software developer specializing in web applications, backend development, and quality assurance. Building reliable systems with PHP, Laravel, and modern web technologies." />
+    <meta name="keywords" content="Rollan Dazo, software developer, web development, backend developer, PHP, Laravel, quality assurance, testing" />
+    <meta name="author" content="Rollan D. Dazo" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rollan D. Dazo – Software Developer" />
+    <meta property="og:description" content="Building reliable web applications and improving software quality. BSIT student with hands-on experience in PHP, Laravel, and quality assurance." />
+    <meta property="og:image" content="/rollan-photo.png" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rollan D. Dazo – Software Developer" />
+    <meta name="twitter:description" content="Building reliable web applications and improving software quality. BSIT student with hands-on experience in PHP, Laravel, and quality assurance." />
+    <meta name="twitter:image" content="/rollan-photo.png" />
+    
+    <title>Rollan D. Dazo – Software Developer</title>
+    
+    <!-- Prevent flash of incorrect theme -->
+    <script>
+      (function() {
+        const savedTheme = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const shouldUseDark = savedTheme === 'dark' || (!savedTheme && prefersDark);
+        
+        if (shouldUseDark) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
