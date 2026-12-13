@@ -95,7 +95,7 @@
                 
                 <!-- Photo background - always visible -->
                 <div class="absolute inset-0 photo-container">
-                  <img src="/rollan-photo.png" alt="Rollan Dazo" class="w-full h-full object-cover" />
+                  <img src="/rollan-photo-v2.png" alt="Rollan Dazo" class="w-full h-full object-cover" />
                   <div class="photo-overlay"></div>
                 </div>
               </div>
